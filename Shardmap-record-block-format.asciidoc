@@ -1,1 +1,1 @@
-[[images/shardmap.record.block.svg]]
+[[images/shardmap.record.block.png]]
