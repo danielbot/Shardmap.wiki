@@ -1,1 +1,1 @@
-Shardmap hashing scheme
+[[images/shardmap.hashing.png]]
