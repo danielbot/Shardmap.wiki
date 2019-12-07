@@ -1,5 +1,3 @@
-# Shardmap media format
-
 [[images/shardmap.media.form.png]]
 
 The bottom part of the directory file is a simple linear range of directory blocks, with a freespace map block appearing once every 4K blocks or so. This freespace mapping needs a post of its own, it is somewhat subtle. This will be a couple of posts in the future.
